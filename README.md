@@ -38,10 +38,7 @@ Funciona no celular e no computador, sem precisar de login nem de aplicativo.
 
 ## Fale com a representação
 
-Problemas, sugestões ou correções na página: fale com a representação da turma pelo grupo ou pelo formulário anônimo de demandas.
-
-- Representante: Aloísio
-- Vice-representante: Victor
+Problemas, sugestões ou correções na página: fale com a representação da turma pelo grupo ou pelo formulário anônimo de demandas.444
 
 ## Sobre este repositório
 
